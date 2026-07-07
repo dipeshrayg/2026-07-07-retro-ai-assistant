@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="retro-container">
+        <div class="output-display" aria-live="polite" id="output-display">
+            <p class="ai-output" id="ai-output">Welcome to the Retro AI Assistant. Type your query below and see the magic happen!</p>
+        </div>
+
+        <div class="input-section">
+            <label for="user-input" class="visually-hidden">User Input</label>
+            <textarea id="user-input" placeholder="Type your question here..." rows="3" aria-label="User input"></textarea>
+            <button id="submit-text" aria-label="Ask AI">Ask AI</button>
+        </div>
+
+        <div class="image-section">
+            <button id="generate-image" aria-label="Generate Image">Generate Image</button>
+            <div class="image-display" id="image-display" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.9.0/dist/tf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
